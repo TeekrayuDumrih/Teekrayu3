@@ -1,2 +1,2 @@
-# NAME:
-# STUDENT ID:
+# NAME: Teekrayu Dumrih
+# STUDENT ID:690610757
